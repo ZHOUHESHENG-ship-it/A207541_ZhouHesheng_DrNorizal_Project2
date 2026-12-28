@@ -30,5 +30,5 @@
 5. Run the app on an Android emulator or physical device.
 
 ## 🎥 VSR Video & e-Portfolio
-- **e-Portfolio URL:** *(在此粘贴你的 GitHub Pages 链接)*
-- **Project 2 VSR (YouTube Unlisted):** *(在此粘贴你的 YouTube 视频链接)*
+- **e-Portfolio URL:** https://zhouhesheng-ship-it.github.io/eportfolio/
+- **Project 2 VSR (YouTube Unlisted):** https://youtu.be/Z0fPRy-w1WA
